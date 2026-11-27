@@ -1,0 +1,24 @@
+body {
+	background-color: dimgrey;
+}
+
+h1 {
+	background-color: gold;
+	border: 4px solid red;	
+	font-family: sans-serif;
+	margin: 30px auto;
+	padding: 20px;
+	text-align: center;
+	width: 1000px;
+}
+
+ul, li {
+	background-color: violet;
+	padding: 40px;
+}
+
+ul {
+	border: 4px solid red;
+	font-size: 20px;
+	margin: 30px;
+}
